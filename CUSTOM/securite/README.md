@@ -1,8 +1,7 @@
-README.md — Pare‑feu GUFW pour Linux Mint
+###### README.md — Pare‑feu GUFW pour Linux Mint
 
-`markdown
-
-🔥 Pare-feu GUFW — Guide complet pour Linux Mint
+# 🔥 Pare-feu GUFW
+### Guide complet pour Linux Mint
 
 GUFW est l’interface graphique officielle du pare-feu UFW (Uncomplicated Firewall).  
 Il permet de gérer facilement les règles réseau entrantes et sortantes, sans passer par la ligne de commande.
@@ -18,11 +17,11 @@ Ce guide explique :
 
 ---
 
-📌 1. Présentation de GUFW
+## 📌 1. Présentation de GUFW
 
 GUFW est une interface graphique simple et intuitive permettant de configurer UFW, le pare-feu intégré à Ubuntu et Linux Mint.
 
-✔ Fonctionnalités principales
+### ✔ Fonctionnalités principales
 
 - Activation/désactivation du pare-feu  
 - Gestion des règles entrantes et sortantes  
@@ -34,14 +33,14 @@ GUFW est une interface graphique simple et intuitive permettant de configurer UF
 
 ---
 
-📦 2. Installation de GUFW
+## 📦 2. Installation de GUFW
 
 GUFW est disponible dans les dépôts officiels de Linux Mint.
 
-`bash
+```bash
 sudo apt update
 sudo apt install gufw
-`
+```
 
 Une fois installé, lance-le depuis :
 
@@ -49,15 +48,15 @@ Menu → Administration → Firewall Configuration
 
 ---
 
-🔐 3. Activer le pare-feu
+## 🔐 3. Activer le pare-feu
 
-Dans GUFW :
+### Dans GUFW :
 
 1. Ouvre l’application  
 2. Active l’interrupteur Status : ON  
 3. Le pare-feu est maintenant actif avec les règles par défaut
 
-Règles par défaut recommandées :
+### Règles par défaut recommandées :
 
 - Incoming : Deny
 - Outgoing : Allow
@@ -66,13 +65,13 @@ C’est la configuration standard la plus sûre pour un poste utilisateur.
 
 ---
 
-🛡️ 4. Profils de sécurité recommandés
+## 🛡️ 4. Profils de sécurité recommandés
 
 GUFW ne propose pas de profils prédéfinis, mais tu peux appliquer ces modèles selon ton niveau de sécurité souhaité.
 
 ---
 
-🟢 Profil BASIC (recommandé pour la plupart des utilisateurs)
+### 🟢 Profil BASIC (recommandé pour la plupart des utilisateurs)
 
 - Incoming : Deny
 - Outgoing : Allow
@@ -83,7 +82,7 @@ Usage : navigation web, bureautique, multimédia.
 
 ---
 
-🟠 Profil STRICT (sécurité renforcée)
+### 🟠 Profil STRICT (sécurité renforcée)
 
 - Incoming : Deny
 - Outgoing : Allow
@@ -95,7 +94,7 @@ Usage : poste sensible, machine de travail, environnement semi‑professionnel.
 
 ---
 
-🔴 Profil REINFORCED (mode paranoïaque)
+### 🔴 Profil REINFORCED (mode paranoïaque)
 
 - Incoming : Deny
 - Outgoing : Deny
@@ -110,9 +109,9 @@ Usage : machine d’analyse, environnement isolé, sécurité maximale.
 
 ---
 
-⚙️ 5. Ajouter une règle
+## ⚙️ 5. Ajouter une règle
 
-➕ Ajouter une règle simple
+### ➕ Ajouter une règle simple
 
 1. Ouvre GUFW  
 2. Clique sur Rules  
@@ -131,7 +130,7 @@ Exemple : autoriser SSH
 
 ---
 
-🧪 6. Mode avancé
+## 🧪 6. Mode avancé
 
 Le mode avancé permet :
 
@@ -147,7 +146,7 @@ GUFW → Preferences → Enable Advanced Mode
 
 ---
 
-📊 7. Logs (journalisation)
+## 📊 7. Logs (journalisation)
 
 Pour activer les logs :
 
@@ -158,13 +157,13 @@ Pour activer les logs :
 
 Les logs sont stockés dans :
 
-`
+```text
 /var/log/ufw.log
-`
+```
 
 ---
 
-🧹 8. Désactiver les services réseau inutiles
+## 🧹 8. Désactiver les services réseau inutiles
 
 Pour renforcer la sécurité, il est recommandé de désactiver :
 
@@ -174,15 +173,15 @@ Pour renforcer la sécurité, il est recommandé de désactiver :
 
 Exemples :
 
-`bash
+```bash
 sudo systemctl disable --now avahi-daemon
 sudo systemctl disable --now smbd nmbd
 sudo systemctl disable --now cups
-`
+```
 
 ---
 
-🧭 9. Bonnes pratiques de sécurité
+## 🧭 9. Bonnes pratiques de sécurité
 
 ✔ Toujours laisser Incoming : Deny
 
@@ -196,28 +195,28 @@ sudo systemctl disable --now cups
 
 ✔ Vérifier régulièrement les ports ouverts :
 
-`bash
+```bash
 ss -tulpen
-`
+```
 
 ✔ Faire un audit régulier (UFW + sysctl + services)
 
 ---
 
-🧰 10. Réinitialiser GUFW / UFW
+## 🧰 10. Réinitialiser GUFW / UFW
 
 Si tu veux repartir de zéro :
 
-`bash
+```bash
 sudo ufw --force reset
 sudo ufw default deny incoming
 sudo ufw default allow outgoing
 sudo ufw enable
-`
+```
 
 ---
 
-📚 11. Ressources utiles
+## 📚 11. Ressources utiles
 
 - Documentation UFW : https://help.ubuntu.com/community/UFW  
 - Documentation GUFW : https://gufw.org/  
@@ -225,16 +224,14 @@ sudo ufw enable
 
 ---
 
-📝 Licence
+## 📝 Licence
 
 Ce guide est fourni librement pour aider les utilisateurs de Linux Mint à configurer leur pare-feu de manière simple et sécurisée.
 
 ---
 
-💬 Support
+## 💬 Support
 
 Pour toute question ou amélioration, n’hésite pas à ouvrir une issue dans ton dépôt GitHub ou à contribuer au projet.
-
-`
 
 ---
