@@ -1,6 +1,5 @@
-LM-Scripts/README.md
+![LM-Scripts](assets/banner.svg)
 
----
 <p align="center">
   <img src="assets/banner.png" alt="LM-Scripts Logo" width="200">
 </p>
@@ -160,3 +159,19 @@ Merci de :
 > Projet maintenu par The MadDoG.tmdg passionné par Linux, l’automatisation et l’optimisation système.
 
 ---
+
+---
+
+## 🚀 Version v1.1.0
+
+Refonte professionnelle : dossier `.github` complet, workflows CI (ShellCheck + syntaxe Bash) et CodeQL, gouvernance, agent Copilot, documentation synchronisée.
+
+```mermaid
+flowchart LR
+    M[main.sh] --> I[install/]
+    M --> C[config/]
+    M --> T[themes/]
+    M --> U[utils/]
+    M --> MT[maintenance/]
+    M --> CU[CUSTOM/]
+```

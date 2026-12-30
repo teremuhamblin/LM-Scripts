@@ -1,3 +1,8 @@
+## [1.1.0] - 2026-12-30
+
+### Amélioré
+- Refonte professionnelle : `.github` complet, CI ShellCheck, CodeQL, SVG, gouvernance, agent Copilot.
+
 ---
 
 # 📄 **CHANGELOG.md**  
