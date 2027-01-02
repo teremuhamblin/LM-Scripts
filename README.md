@@ -175,3 +175,10 @@ flowchart LR
     M --> MT[maintenance/]
     M --> CU[CUSTOM/]
 ```
+
+## ♻️ Idempotence et mode simulation
+
+- Chaque script doit pouvoir être relancé sans effet de bord : vérifier l'état avant d'agir (paquet déjà installé, ligne déjà présente dans un fichier de configuration) plutôt que d'ajouter en aveugle.
+- Prévoir un mode simulation (`DRY_RUN=1`) qui affiche les commandes sans les exécuter, pour relire un plan d'installation avant de l'appliquer.
+- Démarrer les scripts par `set -euo pipefail` et citer systématiquement les variables pour échouer tôt plutôt qu'à moitié.
+- Sauvegarder tout fichier de configuration modifié avec un suffixe daté, et indiquer le chemin de la sauvegarde dans la sortie.
